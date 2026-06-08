@@ -81,8 +81,6 @@ Before running, edit the following variables in each script:
 If you use this pipeline or the AfriPON resource, please cite:
 
 
-text
-
 ## License
 
-[Specify your license, e.g., MIT, GPL‑3.0, or Creative Commons]
+
